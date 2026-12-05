@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>ML Studio · Adrián Luna & Zurisadai Cuevas</title>
+  <title>ML Studio · Adrián Luna &amp; Zurisadai Cuevas</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -64,7 +64,6 @@
       flex-direction: column;
     }
 
-    /* TOPBAR INSTITUCIONAL */
     .topbar {
       background: var(--bg-surface);
       border-bottom: 1px solid var(--border-hairline);
@@ -136,7 +135,6 @@
       user-select: none;
     }
 
-    /* CONTENEDOR PRINCIPAL */
     .shell {
       max-width: 980px;
       width: 100%;
@@ -166,10 +164,9 @@
       margin-top: 6px;
       font-size: 0.925rem;
       color: var(--ink-secondary);
-      max-width: 580px;
+      max-width: 620px;
     }
 
-    /* INDICADOR DE ESTADO */
     .status-pill {
       display: inline-flex;
       align-items: center;
@@ -213,9 +210,9 @@
       background: var(--err-dot);
     }
 
-    /* NAVEGACIÓN DE MODELOS (SEGMENTED CONTROL) */
     .nav-tabs {
       display: inline-flex;
+      flex-wrap: wrap;
       padding: 4px;
       border-radius: var(--radius-lg);
       background: #e9eef5;
@@ -250,7 +247,6 @@
       box-shadow: 0 1px 3px rgba(11, 17, 32, 0.08), 0 1px 2px rgba(11, 17, 32, 0.04);
     }
 
-    /* TARJETA PRINCIPAL */
     .card {
       background: var(--bg-surface);
       border: 1px solid var(--border-hairline);
@@ -286,7 +282,6 @@
       padding: 28px;
     }
 
-    /* SWITCH DE MODO DE ENTRADA */
     .mode-switch {
       display: inline-flex;
       border: 1px solid var(--border-hairline);
@@ -316,7 +311,6 @@
       box-shadow: 0 1px 2px rgba(11, 17, 32, 0.06);
     }
 
-    /* DROPZONE */
     .dropzone {
       border: 1.5px dashed var(--border-strong);
       border-radius: var(--radius-lg);
@@ -369,7 +363,6 @@
       display: none;
     }
 
-    /* CÁMARA */
     .camera-stage {
       background: #090d16;
       border-radius: var(--radius-lg);
@@ -401,7 +394,6 @@
       color: #94a3b8;
     }
 
-    /* VISTA PREVIA + RESULTADO LADO A LADO EN ESCRITORIO */
     .vision-output {
       margin-top: 24px;
       display: grid;
@@ -434,11 +426,55 @@
       display: block;
     }
 
-    /* FORMULARIO DE 13 CAMPOS */
     .form-grid {
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
       gap: 16px 18px;
+    }
+
+    .questions-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      margin-top: 20px;
+    }
+
+    .question-box {
+      border: 1px solid var(--border-hairline);
+      background: var(--bg-subtle);
+      border-radius: var(--radius-lg);
+      padding: 16px;
+    }
+
+    .question-title {
+      font-size: 0.875rem;
+      font-weight: 700;
+      color: var(--ink-primary);
+      margin-bottom: 10px;
+    }
+
+    .options-row {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 10px;
+    }
+
+    .option-card {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-md);
+      padding: 10px 12px;
+      font-size: 0.84rem;
+      color: var(--ink-secondary);
+      cursor: pointer;
+    }
+
+    .option-card input {
+      margin-top: 3px;
+      accent-color: var(--accent);
     }
 
     .field {
@@ -478,7 +514,6 @@
       box-shadow: 0 0 0 3px var(--accent-ring);
     }
 
-    /* BOTONES */
     .btn {
       appearance: none;
       border: 0;
@@ -525,7 +560,6 @@
       font-size: 0.9375rem;
     }
 
-    /* PANEL DE RESULTADO */
     .result-panel {
       border-radius: var(--radius-lg);
       border: 1px solid var(--border-hairline);
@@ -572,6 +606,25 @@
       margin-bottom: 14px;
     }
 
+    .rec-text {
+      white-space: pre-line;
+      font-size: 0.92rem;
+      color: var(--ink-primary);
+      line-height: 1.6;
+    }
+
+    .prompt-box {
+      margin-top: 14px;
+      padding: 12px;
+      border-radius: var(--radius-md);
+      background: rgba(255, 255, 255, 0.75);
+      border: 1px solid var(--ok-border);
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.75rem;
+      color: var(--ink-secondary);
+      white-space: pre-wrap;
+    }
+
     .metric-row + .metric-row {
       margin-top: 12px;
     }
@@ -607,7 +660,6 @@
       transition: width 0.45s var(--ease-out);
     }
 
-    /* FOOTER */
     .footer {
       border-top: 1px solid var(--border-hairline);
       background: var(--bg-surface);
@@ -651,8 +703,8 @@
   <main class="shell">
     <div class="page-head">
       <div>
-        <h1>Inferencia en Tiempo Real</h1>
-        <p>Clasificación visual de mascotas mediante red neuronal convolucional y predicción de adaptabilidad estudiantil.</p>
+        <h1>Inferencia y Tutoría Inteligente</h1>
+        <p>Clasificación de mascotas, predicción de adaptabilidad estudiantil y recomendación personalizada con SBC + Gemini.</p>
       </div>
 
       <div id="status-pill" class="status-pill" role="status" aria-live="polite">
@@ -661,16 +713,19 @@
       </div>
     </div>
 
-    <nav class="nav-tabs" aria-label="Modelos disponibles">
+    <nav class="nav-tabs" aria-label="Módulos disponibles">
       <button id="tab-perros" class="nav-tab is-active" onclick="cambiarModelo('perros')">
         Perros y Gatos
       </button>
       <button id="tab-estudiante" class="nav-tab" onclick="cambiarModelo('estudiante')">
         Adaptabilidad del Estudiante
       </button>
+      <button id="tab-aprendo" class="nav-tab" onclick="cambiarModelo('aprendo')">
+        Cómo aprendo
+      </button>
     </nav>
 
-    <!-- MODELO 1: PERROS Y GATOS -->
+    <!-- MÓDULO 1: PERROS Y GATOS -->
     <section id="panel-perros" class="card">
       <div class="card-header">
         <div>
@@ -710,7 +765,7 @@
       </div>
     </section>
 
-    <!-- MODELO 2: ADAPTABILIDAD DEL ESTUDIANTE -->
+    <!-- MÓDULO 2: ADAPTABILIDAD DEL ESTUDIANTE -->
     <section id="panel-estudiante" class="card is-hidden">
       <div class="card-header">
         <div>
@@ -731,7 +786,7 @@
 
           <div class="field">
             <label for="Age">Edad</label>
-            <select id="Age">
+            <select id="Age" onchange="sincronizarEdad()">
               <option value="1-5">1 a 5 años</option>
               <option value="6-10">6 a 10 años</option>
               <option value="11-15">11 a 15 años</option>
@@ -842,6 +897,91 @@
         <div id="resultado-estudiante" class="result-panel spaced is-hidden"></div>
       </div>
     </section>
+
+    <!-- MÓDULO 3: CÓMO APRENDO (SBC + GEMINI) -->
+    <section id="panel-aprendo" class="card is-hidden">
+      <div class="card-header">
+        <div>
+          <h2>Cómo aprendo</h2>
+          <p>Identifica tu estilo de aprendizaje (Visual o Auditivo) y recibe pasos para aprender sistemas inteligentes en educación.</p>
+        </div>
+      </div>
+
+      <div class="card-body">
+        <div class="form-grid">
+          <div class="field">
+            <label for="nivel-aprendo">Nivel de adaptabilidad</label>
+            <select id="nivel-aprendo">
+              <option value="Low">Low (Baja)</option>
+              <option value="Moderate" selected>Moderate (Moderada)</option>
+              <option value="High">High (Alta)</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="edad-aprendo">Rango de edad</label>
+            <select id="edad-aprendo">
+              <option value="1-5">1 a 5 años</option>
+              <option value="6-10">6 a 10 años</option>
+              <option value="11-15">11 a 15 años</option>
+              <option value="16-20">16 a 20 años</option>
+              <option value="21-25" selected>21 a 25 años</option>
+              <option value="26-30">26 a 30 años</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="questions-stack">
+          <div class="question-box">
+            <div class="question-title">1. Cuando aprendes un tema nuevo, ¿qué te ayuda más?</div>
+            <div class="options-row">
+              <label class="option-card">
+                <input type="radio" name="q1" value="V" checked>
+                <span>Ver diagramas, esquemas o videos cortos.</span>
+              </label>
+              <label class="option-card">
+                <input type="radio" name="q1" value="A">
+                <span>Escuchar una explicación o discutirlo en voz alta.</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="question-box">
+            <div class="question-title">2. Al repasar antes de una prueba, ¿qué prefieres hacer?</div>
+            <div class="options-row">
+              <label class="option-card">
+                <input type="radio" name="q2" value="V" checked>
+                <span>Revisar mapas mentales, resúmenes visuales y colores.</span>
+              </label>
+              <label class="option-card">
+                <input type="radio" name="q2" value="A">
+                <span>Escuchar audios, podcasts o explicar el tema en voz alta.</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="question-box">
+            <div class="question-title">3. Si un programa o herramienta te cuesta trabajo, ¿qué haces primero?</div>
+            <div class="options-row">
+              <label class="option-card">
+                <input type="radio" name="q3" value="V" checked>
+                <span>Mirar capturas, guías gráficas o tutoriales en video.</span>
+              </label>
+              <label class="option-card">
+                <input type="radio" name="q3" value="A">
+                <span>Pedir que me lo expliquen paso a paso o escuchar un audio.</span>
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <button type="button" class="btn btn-primary btn-submit" onclick="solicitarRecomendacion()">
+          Generar recomendación personalizada
+        </button>
+
+        <div id="resultado-aprendo" class="result-panel spaced is-hidden"></div>
+      </div>
+    </section>
   </main>
 
   <footer class="footer">
@@ -849,11 +989,10 @@
   </footer>
 
   <script>
-    // Reemplaza por tu URL activa (sin "/" al final)
+    // Reemplaza por tu URL activa de ngrok (sin "/" al final)
     const SERVIDOR = "https://shine-relocate-skipping.ngrok-free.dev";
     const HEADERS_BASE = { "ngrok-skip-browser-warning": "true" };
 
-    // Detector previo para filtrar fotos que no contienen perros ni gatos
     let detectorPreFiltro = null;
     if (window.mobilenet) {
       mobilenet.load().then(modelo => {
@@ -863,7 +1002,6 @@
       });
     }
 
-    // Clases de ImageNet (MobileNet): 118 razas de perro (151-268) y 5 de gato (281-285)
     const CLASES_PERRO_GATO = new Set([
       "Chihuahua", "Japanese spaniel", "Maltese dog, Maltese terrier, Maltese", "Pekinese, Pekingese, Peke",
       "Shih-Tzu", "Blenheim spaniel", "papillon", "toy terrier", "Rhodesian ridgeback",
@@ -904,8 +1042,6 @@
     async function verificarEsMascota(imgElement) {
       if (!detectorPreFiltro) return true;
       const predicciones = await detectorPreFiltro.classify(imgElement, 50);
-      console.log("MobileNet:", predicciones.map(p => p.className + " " + p.probability.toFixed(3)));
-      // Suma la probabilidad de todas las razas de perro/gato: una raza dudosa no descarta la foto
       const probMascota = predicciones
         .filter(p => CLASES_PERRO_GATO.has(p.className))
         .reduce((acc, p) => acc + p.probability, 0);
@@ -927,11 +1063,23 @@
     }
     comprobarSalud();
 
+    function sincronizarEdad() {
+      const edadEstudiante = document.getElementById("Age")?.value;
+      const edadAprendo = document.getElementById("edad-aprendo");
+      if (edadEstudiante && edadAprendo) {
+        edadAprendo.value = edadEstudiante;
+      }
+    }
+
     function cambiarModelo(modelo) {
       document.getElementById("panel-perros").classList.toggle("is-hidden", modelo !== "perros");
       document.getElementById("panel-estudiante").classList.toggle("is-hidden", modelo !== "estudiante");
+      document.getElementById("panel-aprendo").classList.toggle("is-hidden", modelo !== "aprendo");
+
       document.getElementById("tab-perros").classList.toggle("is-active", modelo === "perros");
       document.getElementById("tab-estudiante").classList.toggle("is-active", modelo === "estudiante");
+      document.getElementById("tab-aprendo").classList.toggle("is-active", modelo === "aprendo");
+
       if (modelo !== "perros") detenerCamara();
     }
 
@@ -943,7 +1091,6 @@
       if (modo === "subir") detenerCamara();
     }
 
-    // Drag & drop en la zona de archivo
     const dropzone = document.getElementById("zona-archivo");
     ["dragenter", "dragover"].forEach(evt => {
       dropzone.addEventListener(evt, e => {
@@ -1022,7 +1169,7 @@
     }
 
     function barraHtml(etiqueta, porcentaje) {
-      const pct = Number(porcentaje).toFixed(1);
+      const pct = Math.max(0, Math.min(100, Number(porcentaje) || 0)).toFixed(1);
       return `
         <div class="metric-row">
           <div class="metric-meta">
@@ -1036,113 +1183,145 @@
       `;
     }
 
-    async function enviarImagen(imagen) {
+    function enviarImagen(archivo) {
       const wrap = document.getElementById("vision-resultado-wrap");
-      const preview = document.getElementById("vista-previa");
+      const img = document.getElementById("vista-previa");
       const box = document.getElementById("resultado-perros");
 
-      preview.src = URL.createObjectURL(imagen);
       wrap.classList.remove("is-hidden");
       box.className = "result-panel";
-      box.innerHTML = `<div class="result-kicker">Procesando</div><div style="font-size:0.875rem;color:var(--ink-secondary)">Verificando contenido de la imagen...</div>`;
+      box.textContent = "Analizando imagen...";
 
-      await new Promise(resolve => {
-        if (preview.complete) resolve();
-        else preview.onload = resolve;
-      });
+      const lector = new FileReader();
+      lector.onload = () => {
+        img.src = lector.result;
+        img.onload = async () => {
+          const esMascota = await verificarEsMascota(img);
+          if (!esMascota) {
+            box.className = "result-panel is-err";
+            box.textContent = "La imagen no parece contener un perro ni un gato. Prueba con otra fotografía.";
+            return;
+          }
 
-      const esValida = await verificarEsMascota(preview);
-      if (!esValida) {
-        box.className = "result-panel is-err";
-        box.innerHTML = `
-          <div class="result-kicker">No clasificado</div>
-          <div class="result-headline" style="color:var(--err-text);margin-bottom:6px;">No se detectó un perro ni un gato</div>
-          <div style="font-size:0.8125rem;">
-            La imagen capturada o subida no corresponde a un perro ni a un gato. Enfoca directamente a la mascota e inténtalo de nuevo.
-          </div>
-        `;
-        return;
-      }
+          const formData = new FormData();
+          formData.append("imagen", archivo, archivo.name || "captura.jpg");
 
-      box.innerHTML = `<div class="result-kicker">Procesando</div><div style="font-size:0.875rem;color:var(--ink-secondary)">Clasificando con tu modelo...</div>`;
+          try {
+            const res = await fetch(`${SERVIDOR}/api/perros-gatos`, {
+              method: "POST",
+              headers: HEADERS_BASE,
+              body: formData
+            });
+            const data = await res.json();
+            if (!res.ok) throw new Error(data.error || ("HTTP " + res.status));
 
-      const formData = new FormData();
-      formData.append("imagen", imagen, "captura.jpg");
+            const probPerro = Number(data.prob_perro ?? 0);
+            const probGato = Number(data.prob_gato ?? (100 - probPerro));
 
-      try {
-        const res = await fetch(`${SERVIDOR}/api/perros-gatos`, {
-          method: "POST",
-          body: formData,
-          headers: HEADERS_BASE
-        });
-        if (!res.ok) throw new Error("Respuesta inválida");
-        const data = await res.json();
-
-        const confianza = Number(data.confianza ?? 0);
-        const esPerro = data.etiqueta === "perro";
-        const etiquetaTexto = esPerro ? "Perro" : "Gato";
-        const confianzaPct = (confianza * 100).toFixed(1);
-        const pPerro = ((data.prob_perro ?? (esPerro ? confianza : 1 - confianza)) * 100);
-        const pGato = ((data.prob_gato ?? (!esPerro ? confianza : 1 - confianza)) * 100);
-
-        box.className = "result-panel is-ok";
-        box.innerHTML = `
-          <div class="result-kicker">Predicción completada</div>
-          <div class="result-headline">${etiquetaTexto} · ${confianzaPct}% de confianza</div>
-          ${barraHtml("Perro", pPerro)}
-          ${barraHtml("Gato", pGato)}
-        `;
-      } catch {
-        box.className = "result-panel is-err";
-        box.textContent = "Error al comunicarse con el servidor. Verifica que esté activo y que SERVIDOR sea correcto.";
-      }
+            box.className = "result-panel is-ok";
+            box.innerHTML = `
+              <div class="result-kicker">Predicción del modelo</div>
+              <div class="result-headline">${data.prediccion || "Resultado"}</div>
+              ${barraHtml("Perro", probPerro)}
+              ${barraHtml("Gato", probGato)}
+            `;
+          } catch (err) {
+            box.className = "result-panel is-err";
+            box.textContent = "Error al clasificar la imagen: " + err.message;
+          }
+        };
+      };
+      lector.readAsDataURL(archivo);
     }
-
-    const COLUMNAS = [
-      "Gender", "Age", "Education Level", "Institution Type",
-      "IT Student", "Location", "Load-shedding", "Financial Condition",
-      "Internet Type", "Network Type", "Class Duration", "Self Lms", "Device"
-    ];
-
-    const TRADUCCION_NIVEL = {
-      High: "Alta",
-      Moderate: "Moderada",
-      Low: "Baja"
-    };
 
     async function evaluarAdaptabilidad() {
       const box = document.getElementById("resultado-estudiante");
+      box.classList.remove("is-hidden");
       box.className = "result-panel spaced";
-      box.innerHTML = `<div class="result-kicker">Procesando</div><div style="font-size:0.875rem;color:var(--ink-secondary)">Calculando probabilidades...</div>`;
+      box.textContent = "Calculando adaptabilidad...";
+
+      const campos = [
+        "Gender", "Age", "Education Level", "Institution Type", "IT Student",
+        "Location", "Load-shedding", "Financial Condition", "Internet Type",
+        "Network Type", "Class Duration", "Self Lms", "Device"
+      ];
 
       const payload = {};
-      for (const col of COLUMNAS) {
-        payload[col] = document.getElementById(col).value;
-      }
+      campos.forEach(id => {
+        payload[id] = document.getElementById(id).value;
+      });
 
       try {
         const res = await fetch(`${SERVIDOR}/api/adaptabilidad`, {
           method: "POST",
-          headers: { "Content-Type": "application/json", ...HEADERS_BASE },
+          headers: { ...HEADERS_BASE, "Content-Type": "application/json" },
           body: JSON.stringify(payload)
         });
-        if (!res.ok) throw new Error("Respuesta inválida");
         const data = await res.json();
+        if (!res.ok) throw new Error(data.error || ("HTTP " + res.status));
 
-        const nivelLegible = TRADUCCION_NIVEL[data.nivel] || data.nivel;
-        const distribucion = (data.probabilidades || [])
-          .map(item => barraHtml(`Adaptabilidad ${TRADUCCION_NIVEL[item.nivel] || item.nivel}`, item.prob * 100))
-          .join("");
+        const nivelDetectado = data.prediccion || data.nivel || "Moderate";
+        const nivelAprendo = document.getElementById("nivel-aprendo");
+        if (["Low", "Moderate", "High"].includes(nivelDetectado) && nivelAprendo) {
+          nivelAprendo.value = nivelDetectado;
+        }
+        sincronizarEdad();
+
+        let barras = "";
+        if (data.probabilidades && typeof data.probabilidades === "object") {
+          barras = Object.entries(data.probabilidades)
+            .map(([k, v]) => barraHtml(k, Number(v) * (Number(v) <= 1 ? 100 : 1)))
+            .join("");
+        }
 
         box.className = "result-panel spaced is-ok";
         box.innerHTML = `
-          <div class="result-kicker">Resultado del modelo</div>
-          <div class="result-headline">Nivel estimado: ${nivelLegible}</div>
-          ${distribucion}
+          <div class="result-kicker">Nivel estimado</div>
+          <div class="result-headline">${nivelDetectado}</div>
+          ${barras}
         `;
-      } catch {
+      } catch (err) {
         box.className = "result-panel spaced is-err";
-        box.textContent = "Error al comunicarse con el servidor. Verifica que esté activo y que SERVIDOR sea correcto.";
+        box.textContent = "Error al evaluar adaptabilidad: " + err.message;
+      }
+    }
+
+    async function solicitarRecomendacion() {
+      const box = document.getElementById("resultado-aprendo");
+      box.classList.remove("is-hidden");
+      box.className = "result-panel spaced";
+      box.textContent = "Generando recomendación con el SBC y Gemini...";
+
+      const respuestas = ["q1", "q2", "q3"].map(nombre => {
+        const sel = document.querySelector(`input[name="${nombre}"]:checked`);
+        return sel ? sel.value : "V";
+      });
+
+      const payload = {
+        respuestas,
+        nivel: document.getElementById("nivel-aprendo").value,
+        edad: document.getElementById("edad-aprendo").value
+      };
+
+      try {
+        const res = await fetch(`${SERVIDOR}/api/recomendacion`, {
+          method: "POST",
+          headers: { ...HEADERS_BASE, "Content-Type": "application/json" },
+          body: JSON.stringify(payload)
+        });
+        const data = await res.json();
+        if (!res.ok) throw new Error(data.error || ("HTTP " + res.status));
+
+        box.className = "result-panel spaced is-ok";
+        box.innerHTML = `
+          <div class="result-kicker">Estilo detectado: ${data.estilo || "visual"}</div>
+          <div class="result-headline">Plan de estudio recomendado</div>
+          <div class="rec-text">${data.recomendacion || ""}</div>
+          ${data.prompt ? `<div class="prompt-box">Prompt enviado:\n${data.prompt}</div>` : ""}
+        `;
+      } catch (err) {
+        box.className = "result-panel spaced is-err";
+        box.textContent = "Error al obtener recomendación: " + err.message;
       }
     }
   </script>
